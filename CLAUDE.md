@@ -29,7 +29,7 @@ Do this quietly when nothing has changed; one line is enough. Never remove a plu
 ## What's here
 
 - `.claude-plugin/marketplace.json` lists the plugins.
-- `plugins/invest/`, `plugins/journal/`, `plugins/memory/`, `plugins/trainer/` and `plugins/learn/`, each with a `.claude-plugin/plugin.json` and skills under `skills/<name>/SKILL.md`.
+- `plugins/invest/`, `plugins/journal/`, `plugins/memory/`, `plugins/trainer/`, `plugins/learn/` and `plugins/assistant/`, each with a `.claude-plugin/plugin.json` and skills under `skills/<name>/SKILL.md`.
 - Three small Python scripts, standard library only, are the only code besides the memory hook: `plugins/invest/skills/sec-data/scripts/edgar.py` (SEC filings and prices), `plugins/trainer/skills/log/scripts/trainer.py` (the training logbook) and `plugins/learn/skills/video/scripts/yt.py` (YouTube transcripts and the notes page). Everything else is skill instructions.
 - Scripts never need anything installed. If one needs a package that is not part of Python itself, find another way.
 

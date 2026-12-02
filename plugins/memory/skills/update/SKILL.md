@@ -1,6 +1,6 @@
 ---
 name: update
-description: Get the newest Homebase skills and install any new plugins, doing every step for the reader. Use for "update homebase", "get the latest", "update my skills", "are there new plugins", "install the new skills", "install the trainer", "install learn", "is there anything new", "I was told there's an update", or when the reader asks for something a Homebase plugin does that is not installed yet.
+description: Get the newest Homebase skills and install any new plugins, doing every step for the reader. Use for "update homebase", "get the latest", "update my skills", "are there new plugins", "install the new skills", "install the trainer", "install learn", "install the assistant", "is there anything new", "I was told there's an update", or when the reader asks for something a Homebase plugin does that is not installed yet.
 ---
 
 # Update Homebase
@@ -37,7 +37,7 @@ claude plugin install <name>@homebase
 
 5. Finish in a few lines:
    - what was updated, and what is new in it if a changelog says;
-   - what was installed, and the first thing to say to try it ("set up my trainer", or paste a YouTube link);
+   - what was installed, and the first thing to say to try it ("set up my trainer", "set up my assistant", or paste a YouTube link);
    - **"Start a new chat for this to take effect."** New and updated skills load when a chat starts. Say this every time something changed.
    - If nothing changed, say "You already have the latest."
 

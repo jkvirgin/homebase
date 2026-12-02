@@ -1,0 +1,5 @@
+{
+  "name": "assistant",
+  "description": "A planning assistant that learns your values and how you decide, keeps track of your habits and calendar, and tells you what to do so you don't have to think it through. Plain files on your own computer.",
+  "author": { "name": "Homebase" }
+}
