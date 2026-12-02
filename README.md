@@ -7,6 +7,7 @@ Small, plain-spoken skills for Claude, for home use. Install what you want; skip
 | **invest** | A weekly brief on the companies you follow, quarterly report analysis straight from SEC filings, a view of your own holdings, and first-read research on a company. Read-only: it never logs in to a brokerage and never tells you to buy or sell. |
 | **journal** | A private journal. You talk or type, it tidies lightly, and saves a dated file on your own computer. |
 | **trainer** | A personal trainer. Tell it what you did, ate, weighed or felt and it keeps the log, plans today's session from your own history and limits, and gives a weekly check-in. Plain files in `~/Homebase/trainer`. |
+| **assistant** | A planning assistant that learns your values and how you decide. It keeps track of your habits and your Google Calendar, then tells you what to do each day, the way you would have chosen. It asks before adding anything to your calendar, and gets better each week as you agree or correct it. |
 | **learn** | Paste a YouTube link and get a short TL;DR plus bullet points with clickable timestamps, saved as a page that opens in your browser. It can also suggest videos for what you are learning. |
 | **memory** | So you don't have to repeat yourself. Key facts and preferences are read at the start of every chat, and a dated history of what you did and decided can be searched later. Both are plain files in `~/Homebase/memory`. |
 
@@ -17,7 +18,7 @@ You need a Claude Pro subscription and Claude Code (the Code tab in the Claude d
 **In Claude Code:**
 
 1. Type `/plugin marketplace add jkvirgin/homebase`.
-2. Type `/plugin install invest@homebase`. Do the same for any of `journal`, `memory`, `trainer` and `learn`.
+2. Type `/plugin install invest@homebase`. Do the same for any of `journal`, `memory`, `trainer`, `learn` and `assistant`.
 3. Type `/plugin`, open the Marketplaces tab, choose homebase and turn on auto-update so you get improvements.
 4. Start a new chat and say **"set up invest"** or **"set up my trainer"**.
 
@@ -39,6 +40,7 @@ You need a Claude Pro subscription and Claude Code (the Code tab in the Claude d
 - "What's new" to see what changed
 - "Set up my trainer", "Log my workout", "I had eggs and toast", "What should I do today", "How was my week"
 - Paste a YouTube link, or "Find me a video on pruning apple trees"
+- "Set up my assistant", "Plan my day", "Should I…", "I did my reading", "Weekly review"
 - "Update homebase" or "Is there anything new" to get the latest and install new plugins, with Claude doing the steps
 - "Remember that…", "What do you remember about me", "Forget that…"
 - "Log this", "What did we do about…", "When did we…"

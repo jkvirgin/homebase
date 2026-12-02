@@ -29,6 +29,11 @@
       "name": "learn",
       "source": "./plugins/learn",
       "description": "Learn from YouTube without watching it all: a short summary with clickable timestamps, saved as a page you can open, plus videos suggested for what you are learning."
+    },
+    {
+      "name": "assistant",
+      "source": "./plugins/assistant",
+      "description": "A planning assistant that learns your values and how you decide, keeps track of your habits and calendar, and tells you what to do so you don't have to think it through. Plain files on your own computer."
     }
   ]
 }
